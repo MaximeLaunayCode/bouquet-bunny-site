@@ -3,4 +3,4 @@
 header{background:#f6cfd0}header img{display:block;width:100%;height:clamp(190px,34vw,400px);object-fit:cover;object-position:50% 45%}
 .in{max-width:760px;margin:auto;padding:26px 20px 30px}h1{font:600 clamp(34px,7vw,50px)/1.05 Fraunces,Georgia,serif;margin:0 0 12px;text-wrap:balance}header p{margin:0;font-size:19px}
 h2{font:600 25px/1.2 Fraunces,Georgia,serif;margin:36px 0 8px}p,ul{margin:0 0 14px}ul{padding-left:22px}li{margin:5px 0}a{color:#a02c50}a:focus-visible{outline:3px solid #a02c50}
-footer{background:#f6cfd0}footer .in{padding-block:22px}footer p{margin:0}
+footer{background:#f6cfd0}footer .in{padding-block:22px}footer p{margin:0}footer .in{padding-bottom:90px}
